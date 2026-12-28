@@ -495,6 +495,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework from Google Research for automated scientific research paper drafting and iterative revision. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-research/paper-orchestra?style=social)
 - [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 - [Codex on Crack](https://github.com/ethanplusai/codex-on-crack) - Coordinates Codex and Claude Code sessions across projects with a panel for tracking activity and replies. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ethanplusai/codex-on-crack?style=social)
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) - Local-first desktop agent workbench with multiple AI runtimes, session handoff, scheduled tasks, MCP tools and optional multi-device delegation. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=social)
 
 #### Agent Protocols & Standards
 
