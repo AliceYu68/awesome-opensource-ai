@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1279" height="481" alt="image" src="https://github.com/user-attachments/assets/c646a37d-8abb-423a-8380-a849217371e5" /><div align="center">
 
 <img src="assets/osai.png" alt="Awesome Open Source AI" width="108" />
 
@@ -1740,6 +1740,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
 - [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 AI papers across five eras, covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
 - [Best MCP Servers](https://github.com/bestmcpservers/best-mcp-servers) - Curated directory of Model Context Protocol (MCP) servers organized by category, with a searchable web catalog. CC0-1.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/bestmcpservers/best-mcp-servers?style=social)
+- [Awesome AI Agents & Templates](https://github.com/VectoreeAI/awesome-ai-agents-templates) - Curated bilingual (English and Chinese) list of 137 open-source AI agent templates across 22 task categories, including coding agents, desktop cowork, RAG, browser agents, and video, each linking to its upstream repository. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)
 
 ---
 
