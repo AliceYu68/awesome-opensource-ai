@@ -1,4 +1,4 @@
-<img width="1279" height="481" alt="image" src="https://github.com/user-attachments/assets/c646a37d-8abb-423a-8380-a849217371e5" /><div align="center">
+<div align="center">
 
 <img src="assets/osai.png" alt="Awesome Open Source AI" width="108" />
 
